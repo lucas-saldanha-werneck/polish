@@ -61,6 +61,8 @@ for each change, and how each check was done), a list of discarded ideas and a s
 /plugin install polish@lucas-tools
 ```
 
+Skill only (any agent): `npx skills add lucas-saldanha-werneck/polish`
+
 ## Use
 
 ```
