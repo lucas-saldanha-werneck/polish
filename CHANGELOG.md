@@ -2,6 +2,10 @@
 
 All notable changes to this plugin. Versions follow `.claude-plugin/plugin.json`.
 
+## 0.2.0 (2026-12-06)
+
+Shorter skill, same behaviour. SKILL.md went from 8,755 to about 6,950 characters: the Purpose, Instructions summary, Prerequisites, Limitations, Troubleshooting and Examples sections repeated the standard and the flow, so they are gone. Every rule, gate and step is unchanged.
+
 ## 0.1.7 (2026-11-13)
 
 - Skill: version and tags, Purpose, Prerequisites, Limitations and Troubleshooting, no vague words in the description; skill score badge.
