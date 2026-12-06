@@ -2,7 +2,7 @@
 name: polish
 description: 'Simplicity review of an app, site, screen or codebase in the style of Linear or Apple Notes (simple purpose, simple architecture, simple design, simple implementation). Lists every change it would make (cut taglines, helper text and secondary labels, fix the layout that depends on them, simplify code), each with its gain for UX, DX and AX, checks whether each change would break anything, and writes an implementation plan. Changes nothing until the user picks. Use when the user says "/polish", "polish this", "make it as clean as Linear", "simplify this screen", "what would you cut here?" or asks for a simplicity review.'
 argument-hint: "[folder, file, URL or screen]"
-version: "0.1.7"
+version: "0.2.0"
 metadata:
   author: Lucas Saldanha Werneck <lucas@2olhares.com>
   tags: [review, simplicity, ux]
